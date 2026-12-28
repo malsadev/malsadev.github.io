@@ -1,0 +1,21 @@
+baseURL: https://malsadev.github.io/malsa-blog/
+locale: en-us
+title: malsa-blog
+theme: PaperMod
+
+
+params:
+  math: true
+  
+markup:
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block:
+            - ['\[', '\]']
+            - ['$$', '$$']
+          inline:
+            - ['\(', '\)']
+            - ['$', '$']
