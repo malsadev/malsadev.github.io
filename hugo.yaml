@@ -11,9 +11,13 @@ params:
   ShowBreadCrumbs: true
   comments: true
   ShowShareButtons: true
-  ShareButtons: [linkedin, github]
+  ShareButtons: [linkedin]
   disableSpecial1stPost: true
-  githubProfile: https://github.com/malsadev
+  socialIcons:
+    - name: github
+      url: https://github.com/malsadev
+    - name: linkedin
+      url: https://www.linkedin.com/in/mustafaalsakkaf/
 
   
 markup:
