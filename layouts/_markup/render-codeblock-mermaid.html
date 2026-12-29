@@ -1,0 +1,9 @@
+{{- .Page.Store.Set "hasMermaid" true -}}
+<figure class="align-center">
+  <pre class="mermaid" style="background: none; text-align: center;">
+{{ .Inner | htmlEscape | safeHTML }}
+  </pre>
+  {{- with .Attributes.caption }}
+  <figcaption><p>{{ . | markdownify }}</p></figcaption>
+  {{- end }}
+</figure>

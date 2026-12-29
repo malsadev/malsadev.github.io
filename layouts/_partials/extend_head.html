@@ -1,3 +1,8 @@
 {{ if or .Params.math .Site.Params.math }}
   {{ partial "math.html" . }}
 {{ end }}
+{{- /* Render the content first so the mermaid code block hook can set its flag. */ -}}
+{{- $noop := .WordCount }}
+{{- if .Page.Store.Get "hasMermaid" }}
+  {{ partial "mermaid.html" . }}
+{{- end }}

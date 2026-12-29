@@ -6,6 +6,19 @@ theme: PaperMod
 
 params:
   math: true
+  ShowBreadCrumbs: true
+  homeInfoParams:
+    Title: Welcome to malsa-blog
+    Content: Notes on programming, and walkthroughs of algorithms and their proofs.
+  socialIcons:
+    - name: github
+      url: https://github.com/malsadev
+
+menus:
+  main:
+    - name: Posts
+      pageRef: /posts
+      weight: 10
   
 markup:
   goldmark:
