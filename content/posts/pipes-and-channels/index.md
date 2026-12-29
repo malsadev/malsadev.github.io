@@ -2,6 +2,7 @@
 date = '2026-12-21T22:54:37-05:00'
 draft = false
 title = 'Pipes and Channels'
+aliases = ['/posts/alternative-model-of-concurrent-programming/']
 ShowToc = true
 +++
 
@@ -152,4 +153,4 @@ block
 ```
 
 ## Conclusion
-Admittedly, the problems mentioned here are not complex enough to warrant the overhead for the clarity that the model provides but remember that what we're eliminating here is the shared bookkeeping, since each operation keeps only its own small piece of state. This can be a huge win in production systems in terms of maintainability. What's important here is the model, because it's transferable.
+Admittedly, the problems mentioned here are not complex enough to warrant the overhead for the clarity that the model provides but remember that what we're eliminating here is the shared bookkeeping, since each operation keeps only its own small piece of state. This can be a huge win in production systems in terms of maintainability.

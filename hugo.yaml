@@ -10,8 +10,6 @@ params:
   defaultTheme: dark
   ShowBreadCrumbs: true
   comments: true
-  ShowShareButtons: true
-  ShareButtons: [linkedin]
   disableSpecial1stPost: true
   socialIcons:
     - name: github
