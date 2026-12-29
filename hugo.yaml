@@ -10,8 +10,7 @@ params:
   comments: true
   ShowShareButtons: true
   ShareButtons: [linkedin, github]
-  homeInfoParams:
-    Title: Welcome to malsadev's blog
+  disableSpecial1stPost: true
   githubProfile: https://github.com/malsadev
 
 menus:
