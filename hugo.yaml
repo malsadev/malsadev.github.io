@@ -1,18 +1,18 @@
 baseURL: https://malsadev.github.io/malsa-blog/
 locale: en-us
-title: malsa-blog
+title: malsadev
 theme: PaperMod
 
 
 params:
   math: true
   ShowBreadCrumbs: true
+  comments: true
+  ShowShareButtons: true
+  ShareButtons: [linkedin, github]
   homeInfoParams:
-    Title: Welcome to malsa-blog
-    Content: Notes on programming, and walkthroughs of algorithms and their proofs.
-  socialIcons:
-    - name: github
-      url: https://github.com/malsadev
+    Title: Welcome to malsadev's blog
+  githubProfile: https://github.com/malsadev
 
 menus:
   main:

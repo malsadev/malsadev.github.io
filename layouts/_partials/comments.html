@@ -1,0 +1,34 @@
+<div id="comments" style="margin-top: var(--gap);"></div>
+<script>
+  (() => {
+    const root = document.documentElement;
+    const theme = () => (root.dataset.theme === "dark" ? "dark" : "light");
+
+    const s = document.createElement("script");
+    s.src = "https://giscus.app/client.js";
+    s.async = true;
+    s.crossOrigin = "anonymous";
+    Object.assign(s.dataset, {
+      repo: "malsadev/malsa-blog",
+      repoId: "R_kgDOTjr4Rg",
+      category: "Announcements",
+      categoryId: "DIC_kwDOTjr4Rs4DMc_E",
+      mapping: "specific",
+      term: {{ strings.TrimPrefix site.Home.RelPermalink .RelPermalink }},
+      strict: "1",
+      reactionsEnabled: "1",
+      emitMetadata: "0",
+      inputPosition: "top",
+      theme: theme(),
+      lang: "en",
+      loading: "lazy",
+    });
+    document.getElementById("comments").append(s);
+
+    // Keep the comment box in step with the light/dark toggle.
+    new MutationObserver(() => {
+      document.querySelector("iframe.giscus-frame")?.contentWindow.postMessage(
+        { giscus: { setConfig: { theme: theme() } } }, "https://giscus.app");
+    }).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+  })();
+</script>
