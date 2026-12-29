@@ -1,11 +1,13 @@
 baseURL: https://malsadev.github.io/
 locale: en-us
-title: malsadev
+title: MalsaDev
 theme: PaperMod
 
 
 params:
   math: true
+  ShowToc: true
+  defaultTheme: dark
   ShowBreadCrumbs: true
   comments: true
   ShowShareButtons: true
@@ -13,11 +15,6 @@ params:
   disableSpecial1stPost: true
   githubProfile: https://github.com/malsadev
 
-menus:
-  main:
-    - name: Posts
-      pageRef: /posts
-      weight: 10
   
 markup:
   goldmark:

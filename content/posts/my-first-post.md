@@ -6,6 +6,6 @@ title = 'My First Post'
 
 In the Name of Allah, The Most Merciful, The Most Compassionate
 
-### Content
+## Content
 - Algorithms and proof walkthroughs
 - Programming

@@ -7,13 +7,13 @@ title = 'Greedy Algorithms'
 
 
 Introduction to Greedy algorithms and a look at one proof technique
-# What is Greedy?
+## What is Greedy?
 
 Greedy algorithms are a type of algorithm that makes locally optimal choices to build the solution to the problem. By "locally optimal", I mean that the algorithm doesn't seem to consider previous choices when choosing a particular item to build the solution. It solely picks based on a criterion called the "Greedy Criterion." Often in practice, we have to transform the input somehow such that the algorithm makes its locally optimal choices in a way that produces an optimal solution at the end.
 
 There are many problems that can be solved using a greedy approach with surprisingly efficient runtimes. One famous problem which can be solved using a Greedy approach is the Knapsack problem which we will study here.
 
-# Knapsack Problem
+## Knapsack Problem
 
 The Knapsack problem is an old problem that traces its roots to the 19th century, when it was first formally studied by mathematician George Mathews. It's defined this way:
 
@@ -23,7 +23,7 @@ An interesting tidbit about this problem is that it was directly related to WW1,
 
 OK, let's leave that aside and dig into how this can be solved.
 
-# Burden of Proof
+## Burden of Proof
 The knapsack problem is a simple problem to formulate, but it's not immediately clear how you should
 pick the objects, and it's even less clear how to prove that a given approach yields the optimal solution always (as is the case for many problems). For example, do you proceed with picking the most valuable objects until you reach the maximum weight? Or maybe you focus on the weights and decide to pick the objects with the least weights until you reach the maximum weight? 
 
@@ -70,7 +70,7 @@ If you sort the items using the value density as a key, and pick objects with hi
 
 
 
-## Proof for greedy algorithms
+### Proof for greedy algorithms
 Most of the time, there is a specific recipe to follow when you want to prove that a greedy approach is optimal. It involves arguing that when an optimal solution exists, the solution built by the greedy approach is at least as good as the optimal solution. Concretely this means that we imagine an optimal solution exists, we study its structure and derive some properties about the solution. Then, we reason that those properties hold for the greedy solution as well.
 
 This is easier said than done. I think the most difficult part is discovering those properties. To me, this is like pulling a rabbit and a pigeon out of a hat.
@@ -109,7 +109,7 @@ where $ 0 \leq x_i \leq 1 $ denotes how much of object $i$ the greedy solution t
 The idea of the proof is to argue $V_{greedy} \geq V_{opt}$ but with the properties derived, there really isn't much we can do. So we have to work harder.
 
 
-## Proof
+### Proof
 
 One important question we have to ask is what happens when $ W \geq \sum_{i=1}^{n} w_i $? How should the solution look when the maximum allowable weight is large enough that we don't really have to care about how to break up the objects? Obviously, we could just take all the objects, and that would be optimal. In fact, that is what our greedy solution will produce. It will look like this:
 

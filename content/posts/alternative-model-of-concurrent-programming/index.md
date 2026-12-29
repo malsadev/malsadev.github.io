@@ -20,7 +20,7 @@ For concreteness, we'll look at three problems where we can apply this model.
 Imagine your documents are laid out as Letter-sized pages, but you have a stack of Legal-sized paper to print them on. How would you print them so that no space on the Legal paper is wasted?
 A Legal page is longer than a Letter page, so after printing one Letter page there is still room for the start of the next.
 
-{{< figure src="paper-size.jpg" alt="Different paper sizes" align="center" caption="Figure 1: Letter, Legal and Tabloid paper sizes. Credit: [Church Paper](https://www.churchpaper.com/the-paper-guide-paper-sizes/)." >}}
+{{< figure src="paper-size.svg" alt="A Letter page (8.5 by 11 inches) beside a Legal page (8.5 by 14 inches)" align="center" caption="Figure 1: Letter and Legal paper sizes." >}}
 
 
 If you're accustomed to a sequential model, a possible solution could look like the following:
