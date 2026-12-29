@@ -46,7 +46,7 @@ infinite loop
 end
 ```
 
-If we detach ourselves from sequential thinking, then we can send one line at a time through a channel instead. Using the model depicted in Figure 2, we transform the shape of the problem from managing state to a pipeline of two processes with each having its own simple (and almost stateless) logic.
+If we detach ourselves from sequential thinking, then we can send one line at a time through a channel instead. Using the model depicted in Figure 2, we transform the shape of the problem from managing state to a pipeline of two processes with each having its own simple logic.
 
 
 ```mermaid {caption="Figure 2: The printing problem as a graph of concurrent operations."}
